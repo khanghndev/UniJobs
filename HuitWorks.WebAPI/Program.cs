@@ -1,0 +1,226 @@
+﻿// File: Program.cs
+using System.Text;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Tokens;
+using Microsoft.OpenApi.Models;
+using HuitWorks.WebAPI.Data;
+using HuitWorks.WebAPI.Services; // THÊM DÒNG NÀY: để sử dụng IGeocodingService và NominatimGeocodingService
+using HuitWorks.WebAPI.Hubs;
+using Microsoft.Extensions.Options;
+using Newtonsoft.Json.Converters;
+using Newtonsoft.Json.Serialization;
+
+var builder = WebApplication.CreateBuilder(args);
+// Đọc cấu hình từ appsettings.json
+builder.Configuration.AddJsonFile("appsettings.json", optional: false, reloadOnChange: true);
+builder.Services.AddMemoryCache();
+// Cấu hình Controllers và NewtonsoftJson cho việc xử lý vòng lặp tham chiếu
+builder.Services.AddControllers()
+   .AddNewtonsoftJson(opts =>
+   {
+       opts.SerializerSettings.ReferenceLoopHandling = Newtonsoft.Json.ReferenceLoopHandling.Ignore;
+       opts.SerializerSettings.Converters.Add(new StringEnumConverter(new CamelCaseNamingStrategy(), allowIntegerValues: false));
+   });
+builder.Services.AddSignalR();
+
+// Cấu hình DbContext
+builder.Services.AddDbContext<JobConnectDbContext>(options =>
+   options.UseMySql(
+      builder.Configuration.GetConnectionString("DefaultConnection"),
+      new MySqlServerVersion(new Version(8, 0, 0)) // Đảm bảo phiên bản MySQL Server của bạn
+   )
+);
+
+// Firebase đã được loại bỏ - ứng dụng sử dụng JWT authentication
+
+
+// Cấu hình JWT Authentication
+var jwtConfig = builder.Configuration.GetSection("JwtSettings");
+var keyBytes = Encoding.UTF8.GetBytes(jwtConfig["Key"]!); // Sử dụng null-forgiving operator `!` nếu bạn chắc chắn "Key" luôn tồn tại
+
+builder.Services.AddAuthentication(options =>
+{
+    options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+    options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+})
+.AddJwtBearer(options =>
+{
+    options.TokenValidationParameters = new TokenValidationParameters
+    {
+        ValidateIssuer = true,
+        ValidateAudience = true,
+        ValidateLifetime = true,
+        ValidateIssuerSigningKey = true,
+        ValidIssuer = jwtConfig["Issuer"],
+        ValidAudience = jwtConfig["Audience"],
+        IssuerSigningKey = new SymmetricSecurityKey(keyBytes)
+    };
+    // Cho phép SignalR nhận JWT qua query string (trên WebSocket)
+    options.Events = new JwtBearerEvents
+    {
+        OnMessageReceived = context =>
+        {
+            var accessToken = context.Request.Query["access_token"];
+            var path = context.HttpContext.Request.Path;
+            if (!string.IsNullOrEmpty(accessToken) && (path.StartsWithSegments("/hubs/chat") || path.StartsWithSegments("/chathub")))
+            {
+                context.Token = accessToken;
+            }
+            return Task.CompletedTask;
+        }
+    };
+});
+
+// Cấu hình Authorization
+builder.Services.AddAuthorization();
+
+// Cấu hình CORS
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowAll", policy =>
+    {
+        // Cho WebSocket + Cookie/Auth (SignalR) hoạt động với nhiều origin
+        policy
+            .SetIsOriginAllowed(_ => true)
+            .AllowAnyHeader()
+            .AllowAnyMethod()
+            .AllowCredentials();
+    });
+});
+
+// THÊM DÒNG NÀY ĐỂ ĐĂNG KÝ GEOCODING SERVICE
+// Đăng ký IGeocodingService và HttpClient được quản lý cho NominatimGeocodingService
+builder.Services.AddHttpClient<IGeocodingService, NominatimGeocodingService>();
+
+// Đăng ký Spatial Query Service
+builder.Services.AddScoped<ISpatialQueryService, SpatialQueryService>();
+
+// Đăng ký Appwrite Spatial Service (for future Appwrite integration)
+builder.Services.AddScoped<IAppwriteSpatialService, AppwriteSpatialService>();
+
+// Đăng ký PDF Text Extraction Service
+builder.Services.AddHttpClient<PdfTextExtractionService>();
+
+// Đăng ký CV Analysis Service
+builder.Services.AddScoped<CvAnalysisService>();
+builder.Services.AddScoped<IAppwriteStorageService, AppwriteStorageService>();
+
+// Đăng ký Job Recommendation Service
+builder.Services.AddScoped<IJobRecommendationService, JobRecommendationService>();
+
+// Model AI (CV matching & skill recommendations)
+builder.Services.Configure<ModelAISettings>(builder.Configuration.GetSection(ModelAISettings.SectionName));
+builder.Services.AddHttpClient<IModelAIService, ModelAIService>();
+
+// Đăng ký CV Render Service
+builder.Services.AddScoped<ICvRenderService, CvRenderService>();
+
+// Đăng ký CV Template Seed Service
+builder.Services.AddScoped<ICvTemplateSeedService, CvTemplateSeedService>();
+
+// Đăng ký Supabase Auth Service
+builder.Services.AddScoped<ISupabaseAuthService, SupabaseAuthService>();
+
+// Đăng ký Supabase Service cho PostgREST + Realtime
+builder.Services.AddSingleton<ISupabaseService, SupabaseService>();
+
+// Đăng ký Push Notification Service
+builder.Services.AddScoped<IPushNotificationService, PushNotificationService>();
+
+// Đăng ký Email Service
+builder.Services.AddScoped<IEmailService, EmailService>();
+
+// Đăng ký Invoice Service
+builder.Services.AddScoped<IInvoiceService, InvoiceService>();
+
+// Mã hóa hội thoại
+builder.Services.Configure<ConversationEncryptionOptions>(builder.Configuration.GetSection("ConversationEncryption"));
+builder.Services.AddSingleton<IMessageEncryptionService, MessageEncryptionService>();
+
+builder.Services.Configure<MomoSettings>(builder.Configuration.GetSection("Momo"));
+builder.Services.AddHttpClient<IMomoService, MomoService>();
+builder.Services.Configure<PayOsSettings>(builder.Configuration.GetSection("PayOs"));
+builder.Services.AddHttpClient<IPayOsService, PayOsService>()
+    .ConfigurePrimaryHttpMessageHandler(() =>
+    {
+        var handler = new HttpClientHandler();
+        // Chỉ bỏ qua SSL validation trong môi trường Development
+        if (builder.Environment.IsDevelopment())
+        {
+            handler.ServerCertificateCustomValidationCallback = 
+                (message, cert, chain, errors) => true;
+        }
+        return handler;
+    });
+
+// Đăng ký Background Service để cleanup OTP hết hạn
+builder.Services.AddHostedService<OtpCleanupService>();
+
+
+// Cấu hình Swagger/OpenAPI
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen(c =>
+{
+    c.SwaggerDoc("v1", new OpenApiInfo { Title = "HuitWorks API", Version = "v1" });
+    c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+    {
+        In = ParameterLocation.Header,
+        Description = "Nhập 'Bearer {token}' vào ô này",
+        Name = "Authorization",
+        Type = SecuritySchemeType.ApiKey,
+        Scheme = "Bearer"
+    });
+    c.AddSecurityRequirement(new OpenApiSecurityRequirement
+   {
+      {
+         new OpenApiSecurityScheme
+         {
+            Reference = new OpenApiReference
+            {
+               Type = ReferenceType.SecurityScheme,
+               Id = "Bearer"
+            }
+         },
+         Array.Empty<string>() // Hoặc new List<string>()
+      }
+   });
+});
+
+var app = builder.Build();
+
+
+// Khởi tạo Supabase Client một lần khi ứng dụng start
+var supabaseService = app.Services.GetRequiredService<ISupabaseService>();
+await supabaseService.InitializeAsync();
+
+// Cấu hình HTTP request pipeline.
+if (app.Environment.IsDevelopment())
+{
+    app.UseDeveloperExceptionPage(); // Hiển thị trang lỗi chi tiết trong môi trường development
+    app.UseSwagger();
+    app.UseSwaggerUI(c => c.SwaggerEndpoint("/swagger/v1/swagger.json", "HuitWorks API v1"));
+}
+else
+{
+    // Trong môi trường production, bạn có thể muốn có một error handler tùy chỉnh
+    // app.UseExceptionHandler("/Error");
+    // app.UseHsts(); // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
+}
+
+app.UseHttpsRedirection(); // Chuyển hướng HTTP sang HTTPS
+app.UseCors("AllowAll"); // Áp dụng chính sách CORS (duy nhất)
+
+app.UseAuthentication(); // Kích hoạt middleware xác thực
+app.UseAuthorization();  // Kích hoạt middleware phân quyền
+
+// Phục vụ static files (để truy cập các file PDF đã export trong /wwwroot/uploads/cv)
+app.UseStaticFiles();
+
+app.MapControllers();    // Map các route đến controllers
+app.MapHub<ChatHub>("/hubs/chat");
+app.MapHub<ChatHub>("/chathub");
+app.MapHub<NotificationHub>("/hubs/notification");
+app.MapHub<NotificationHub>("/notificationhub");
+
+app.Run();

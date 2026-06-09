@@ -1,0 +1,130 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khan - UniJobs_20251118_235427.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>HuitWorks.WebAPI</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/HuitWorks.WebAPI</BasePath>
+      <RelativePath>uploads/cv/Nguyễn Khánh Khan - UniJobs_20251118_235427.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>xysg3fnixg</Fingerprint>
+      <Integrity>qWVU1hHOjRJhAgnCSWTTe6sUJyujiT2NqZ2AWFCh5do=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khan - UniJobs_20251118_235427.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khan - UniJobs_20251119_000435.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>HuitWorks.WebAPI</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/HuitWorks.WebAPI</BasePath>
+      <RelativePath>uploads/cv/Nguyễn Khánh Khan - UniJobs_20251119_000435.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>gs3u8rws9y</Fingerprint>
+      <Integrity>UD0s7ZMx8jbfyQ/Lj6aLEHSUILA9MkORDDpNrb6O1Ac=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khan - UniJobs_20251119_000435.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khang - UniJobs_20251118_234054.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>HuitWorks.WebAPI</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/HuitWorks.WebAPI</BasePath>
+      <RelativePath>uploads/cv/Nguyễn Khánh Khang - UniJobs_20251118_234054.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>kik3yagyhp</Fingerprint>
+      <Integrity>nNT+0GICfNc40tMUNge07l0EJekl5sOzUqHGMUdT9Sk=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khang - UniJobs_20251118_234054.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khang - UniJobs_20251118_234200.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>HuitWorks.WebAPI</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/HuitWorks.WebAPI</BasePath>
+      <RelativePath>uploads/cv/Nguyễn Khánh Khang - UniJobs_20251118_234200.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>zfdqny9pa8</Fingerprint>
+      <Integrity>j9WvmjCZGoEC8htKr2Fs3XYQFLIZVJupNEFWRZJ7h+M=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khang - UniJobs_20251118_234200.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khangg - UniJobs_20251119_000846.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>HuitWorks.WebAPI</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/HuitWorks.WebAPI</BasePath>
+      <RelativePath>uploads/cv/Nguyễn Khánh Khangg - UniJobs_20251119_000846.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>u7tbf3qjbj</Fingerprint>
+      <Integrity>qiPmqsQOAJYiiypIoIeaue8ohiilARQAVHtVBMznXdE=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khangg - UniJobs_20251119_000846.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khangg - UniJobs_20251119_004059.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>HuitWorks.WebAPI</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/HuitWorks.WebAPI</BasePath>
+      <RelativePath>uploads/cv/Nguyễn Khánh Khangg - UniJobs_20251119_004059.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>cfgs6p32hd</Fingerprint>
+      <Integrity>2ENZ+RFhprPueuZ3c3blYfN7c1mnkz6fZhMUhz/StyQ=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khangg - UniJobs_20251119_004059.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khangs - UniJobs_20251118_235111.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>HuitWorks.WebAPI</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/HuitWorks.WebAPI</BasePath>
+      <RelativePath>uploads/cv/Nguyễn Khánh Khangs - UniJobs_20251118_235111.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>yc4j1otv83</Fingerprint>
+      <Integrity>0i2ZSfBwerJ6gUYtmS8llVWnUlvpBqz8Y3B1XDydk4I=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cv\Nguyễn Khánh Khangs - UniJobs_20251118_235111.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+  </ItemGroup>
+</Project>

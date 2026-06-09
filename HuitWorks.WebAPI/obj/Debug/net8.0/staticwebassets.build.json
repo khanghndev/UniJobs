@@ -1,0 +1,743 @@
+{
+  "Version": 1,
+  "Hash": "yVWESDNiXiM2cQF3uTs6bZ3hRCFbXcbpdomy13heR2M=",
+  "Source": "HuitWorks.WebAPI",
+  "BasePath": "_content/HuitWorks.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "HuitWorks.WebAPI\\wwwroot",
+      "Source": "HuitWorks.WebAPI",
+      "ContentRoot": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\",
+      "BasePath": "_content/HuitWorks.WebAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251118_235427.pdf",
+      "SourceId": "HuitWorks.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\",
+      "BasePath": "_content/HuitWorks.WebAPI",
+      "RelativePath": "uploads/cv/Nguyễn Khánh Khan - UniJobs_20251118_235427#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "xysg3fnixg",
+      "Integrity": "qWVU1hHOjRJhAgnCSWTTe6sUJyujiT2NqZ2AWFCh5do=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251118_235427.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251119_000435.pdf",
+      "SourceId": "HuitWorks.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\",
+      "BasePath": "_content/HuitWorks.WebAPI",
+      "RelativePath": "uploads/cv/Nguyễn Khánh Khan - UniJobs_20251119_000435#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gs3u8rws9y",
+      "Integrity": "UD0s7ZMx8jbfyQ/Lj6aLEHSUILA9MkORDDpNrb6O1Ac=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251119_000435.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234054.pdf",
+      "SourceId": "HuitWorks.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\",
+      "BasePath": "_content/HuitWorks.WebAPI",
+      "RelativePath": "uploads/cv/Nguyễn Khánh Khang - UniJobs_20251118_234054#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "kik3yagyhp",
+      "Integrity": "nNT+0GICfNc40tMUNge07l0EJekl5sOzUqHGMUdT9Sk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234054.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234200.pdf",
+      "SourceId": "HuitWorks.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\",
+      "BasePath": "_content/HuitWorks.WebAPI",
+      "RelativePath": "uploads/cv/Nguyễn Khánh Khang - UniJobs_20251118_234200#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zfdqny9pa8",
+      "Integrity": "j9WvmjCZGoEC8htKr2Fs3XYQFLIZVJupNEFWRZJ7h+M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234200.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_000846.pdf",
+      "SourceId": "HuitWorks.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\",
+      "BasePath": "_content/HuitWorks.WebAPI",
+      "RelativePath": "uploads/cv/Nguyễn Khánh Khangg - UniJobs_20251119_000846#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u7tbf3qjbj",
+      "Integrity": "qiPmqsQOAJYiiypIoIeaue8ohiilARQAVHtVBMznXdE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_000846.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_004059.pdf",
+      "SourceId": "HuitWorks.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\",
+      "BasePath": "_content/HuitWorks.WebAPI",
+      "RelativePath": "uploads/cv/Nguyễn Khánh Khangg - UniJobs_20251119_004059#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "cfgs6p32hd",
+      "Integrity": "2ENZ+RFhprPueuZ3c3blYfN7c1mnkz6fZhMUhz/StyQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_004059.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangs - UniJobs_20251118_235111.pdf",
+      "SourceId": "HuitWorks.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\",
+      "BasePath": "_content/HuitWorks.WebAPI",
+      "RelativePath": "uploads/cv/Nguyễn Khánh Khangs - UniJobs_20251118_235111#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yc4j1otv83",
+      "Integrity": "0i2ZSfBwerJ6gUYtmS8llVWnUlvpBqz8Y3B1XDydk4I=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cv\\Nguyễn Khánh Khangs - UniJobs_20251118_235111.pdf"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khan - UniJobs_20251118_235427.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251118_235427.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "205824"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qWVU1hHOjRJhAgnCSWTTe6sUJyujiT2NqZ2AWFCh5do=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 16:54:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qWVU1hHOjRJhAgnCSWTTe6sUJyujiT2NqZ2AWFCh5do="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khan - UniJobs_20251118_235427.xysg3fnixg.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251118_235427.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "205824"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qWVU1hHOjRJhAgnCSWTTe6sUJyujiT2NqZ2AWFCh5do=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 16:54:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xysg3fnixg"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cv/Nguyễn Khánh Khan - UniJobs_20251118_235427.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qWVU1hHOjRJhAgnCSWTTe6sUJyujiT2NqZ2AWFCh5do="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khan - UniJobs_20251119_000435.gs3u8rws9y.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251119_000435.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "205938"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UD0s7ZMx8jbfyQ/Lj6aLEHSUILA9MkORDDpNrb6O1Ac=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:04:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gs3u8rws9y"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cv/Nguyễn Khánh Khan - UniJobs_20251119_000435.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UD0s7ZMx8jbfyQ/Lj6aLEHSUILA9MkORDDpNrb6O1Ac="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khan - UniJobs_20251119_000435.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251119_000435.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "205938"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UD0s7ZMx8jbfyQ/Lj6aLEHSUILA9MkORDDpNrb6O1Ac=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:04:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UD0s7ZMx8jbfyQ/Lj6aLEHSUILA9MkORDDpNrb6O1Ac="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khang - UniJobs_20251118_234054.kik3yagyhp.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234054.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204994"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nNT+0GICfNc40tMUNge07l0EJekl5sOzUqHGMUdT9Sk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 16:40:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "kik3yagyhp"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cv/Nguyễn Khánh Khang - UniJobs_20251118_234054.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nNT+0GICfNc40tMUNge07l0EJekl5sOzUqHGMUdT9Sk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khang - UniJobs_20251118_234054.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234054.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204994"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nNT+0GICfNc40tMUNge07l0EJekl5sOzUqHGMUdT9Sk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 16:40:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nNT+0GICfNc40tMUNge07l0EJekl5sOzUqHGMUdT9Sk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khang - UniJobs_20251118_234200.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234200.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204994"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j9WvmjCZGoEC8htKr2Fs3XYQFLIZVJupNEFWRZJ7h+M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 16:42:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-j9WvmjCZGoEC8htKr2Fs3XYQFLIZVJupNEFWRZJ7h+M="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khang - UniJobs_20251118_234200.zfdqny9pa8.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234200.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "204994"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j9WvmjCZGoEC8htKr2Fs3XYQFLIZVJupNEFWRZJ7h+M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 16:42:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zfdqny9pa8"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cv/Nguyễn Khánh Khang - UniJobs_20251118_234200.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-j9WvmjCZGoEC8htKr2Fs3XYQFLIZVJupNEFWRZJ7h+M="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khangg - UniJobs_20251119_000846.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_000846.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "206125"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qiPmqsQOAJYiiypIoIeaue8ohiilARQAVHtVBMznXdE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:08:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qiPmqsQOAJYiiypIoIeaue8ohiilARQAVHtVBMznXdE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khangg - UniJobs_20251119_000846.u7tbf3qjbj.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_000846.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "206125"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qiPmqsQOAJYiiypIoIeaue8ohiilARQAVHtVBMznXdE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:08:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u7tbf3qjbj"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cv/Nguyễn Khánh Khangg - UniJobs_20251119_000846.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qiPmqsQOAJYiiypIoIeaue8ohiilARQAVHtVBMznXdE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khangg - UniJobs_20251119_004059.cfgs6p32hd.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_004059.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "208061"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2ENZ+RFhprPueuZ3c3blYfN7c1mnkz6fZhMUhz/StyQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:40:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cfgs6p32hd"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cv/Nguyễn Khánh Khangg - UniJobs_20251119_004059.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2ENZ+RFhprPueuZ3c3blYfN7c1mnkz6fZhMUhz/StyQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khangg - UniJobs_20251119_004059.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_004059.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "208061"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2ENZ+RFhprPueuZ3c3blYfN7c1mnkz6fZhMUhz/StyQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:40:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2ENZ+RFhprPueuZ3c3blYfN7c1mnkz6fZhMUhz/StyQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khangs - UniJobs_20251118_235111.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangs - UniJobs_20251118_235111.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "205540"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0i2ZSfBwerJ6gUYtmS8llVWnUlvpBqz8Y3B1XDydk4I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 16:51:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0i2ZSfBwerJ6gUYtmS8llVWnUlvpBqz8Y3B1XDydk4I="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cv/Nguyễn Khánh Khangs - UniJobs_20251118_235111.yc4j1otv83.pdf",
+      "AssetFile": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangs - UniJobs_20251118_235111.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "205540"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0i2ZSfBwerJ6gUYtmS8llVWnUlvpBqz8Y3B1XDydk4I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 16:51:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yc4j1otv83"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cv/Nguyễn Khánh Khangs - UniJobs_20251118_235111.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0i2ZSfBwerJ6gUYtmS8llVWnUlvpBqz8Y3B1XDydk4I="
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|c:\\users\\minh\\downloads\\mobile_jobconnect_api_final\\huitworks.webapi\\controllers\\modelaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|solutionrelative:huitworks.webapi\\controllers\\modelaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|c:\\users\\minh\\downloads\\mobile_jobconnect_api_final\\huitworks.webapi\\controllers\\jobrecommendationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|solutionrelative:huitworks.webapi\\controllers\\jobrecommendationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|c:\\users\\minh\\downloads\\mobile_jobconnect_api_final\\huitworks.webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|solutionrelative:huitworks.webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|c:\\users\\minh\\downloads\\mobile_jobconnect_api_final\\huitworks.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|solutionrelative:huitworks.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|c:\\users\\minh\\downloads\\mobile_jobconnect_api_final\\huitworks.webapi\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|solutionrelative:huitworks.webapi\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|c:\\users\\minh\\downloads\\mobile_jobconnect_api_final\\huitworks.webapi\\controllers\\contentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|solutionrelative:huitworks.webapi\\controllers\\contentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|c:\\users\\minh\\downloads\\mobile_jobconnect_api_final\\huitworks.webapi\\controllers\\bannercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32F9193-52DC-4402-9DE7-9BBA3558F8D5}|HuitWorks.WebAPI\\HuitWorks.WebAPI.csproj|solutionrelative:huitworks.webapi\\controllers\\bannercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "HuitWorks.WebAPI\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "HuitWorks.WebAPI\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:59:08.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ContentController.cs",
+              "DocumentMoniker": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Controllers\\ContentController.cs",
+              "RelativeDocumentMoniker": "HuitWorks.WebAPI\\Controllers\\ContentController.cs",
+              "ToolTip": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Controllers\\ContentController.cs",
+              "RelativeToolTip": "HuitWorks.WebAPI\\Controllers\\ContentController.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:58:54.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BannerController.cs",
+              "DocumentMoniker": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Controllers\\BannerController.cs",
+              "RelativeDocumentMoniker": "HuitWorks.WebAPI\\Controllers\\BannerController.cs",
+              "ToolTip": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Controllers\\BannerController.cs",
+              "RelativeToolTip": "HuitWorks.WebAPI\\Controllers\\BannerController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:58:45.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "HuitWorks.WebAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "HuitWorks.WebAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAANgCAAAAAAAAAAAiwFEBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:41:22.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JobRecommendationController.cs",
+              "DocumentMoniker": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Controllers\\JobRecommendationController.cs",
+              "RelativeDocumentMoniker": "HuitWorks.WebAPI\\Controllers\\JobRecommendationController.cs",
+              "ToolTip": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Controllers\\JobRecommendationController.cs",
+              "RelativeToolTip": "HuitWorks.WebAPI\\Controllers\\JobRecommendationController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:44:41.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "HuitWorks.WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Program.cs",
+              "RelativeToolTip": "HuitWorks.WebAPI\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:41:04.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ModelAIController.cs",
+              "DocumentMoniker": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Controllers\\ModelAIController.cs",
+              "RelativeDocumentMoniker": "HuitWorks.WebAPI\\Controllers\\ModelAIController.cs",
+              "ToolTip": "C:\\Users\\Minh\\Downloads\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\Controllers\\ModelAIController.cs",
+              "RelativeToolTip": "HuitWorks.WebAPI\\Controllers\\ModelAIController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAtwFEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:40:21.855Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

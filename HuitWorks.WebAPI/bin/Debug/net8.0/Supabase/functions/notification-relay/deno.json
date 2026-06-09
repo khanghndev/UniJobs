@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "start": "deno run --allow-net --allow-env index.ts"
+  },
+  "compilerOptions": {
+    "lib": ["deno.ns", "dom"]
+  },
+  "deploy": {
+    "env": ["SB_URL", "SB_SERVICE_ROLE_KEY"]
+  }
+}

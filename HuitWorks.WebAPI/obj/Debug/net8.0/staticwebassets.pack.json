@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251118_235427.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251118_235427.pdf"
+    },
+    {
+      "Id": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251119_000435.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cv\\Nguyễn Khánh Khan - UniJobs_20251119_000435.pdf"
+    },
+    {
+      "Id": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234054.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234054.pdf"
+    },
+    {
+      "Id": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234200.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cv\\Nguyễn Khánh Khang - UniJobs_20251118_234200.pdf"
+    },
+    {
+      "Id": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_000846.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_000846.pdf"
+    },
+    {
+      "Id": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_004059.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cv\\Nguyễn Khánh Khangg - UniJobs_20251119_004059.pdf"
+    },
+    {
+      "Id": "C:\\Users\\khang\\Downloads\\NghiemThu_NCKH\\Mobile_Jobconnect_api_final\\HuitWorks.WebAPI\\wwwroot\\uploads\\cv\\Nguyễn Khánh Khangs - UniJobs_20251118_235111.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cv\\Nguyễn Khánh Khangs - UniJobs_20251118_235111.pdf"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.HuitWorks.WebAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.HuitWorks.WebAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.HuitWorks.WebAPI.props",
+      "PackagePath": "build\\HuitWorks.WebAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.HuitWorks.WebAPI.props",
+      "PackagePath": "buildMultiTargeting\\HuitWorks.WebAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.HuitWorks.WebAPI.props",
+      "PackagePath": "buildTransitive\\HuitWorks.WebAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
